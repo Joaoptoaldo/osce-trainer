@@ -207,7 +207,7 @@ A integração é isolada na camada de infraestrutura atrás de contratos intern
 
 **Pendências:**
 - Definir provedor/biblioteca de IA (impacta formatos de API, streaming, tokens)
-- Validar schemas JSON Schema com equipe técnica (`arquitetura.md` §9.1)
+- Validar schemas JSON Schema (`arquitetura.md` §9.1)
 - Definir `resumo_estacao` mínimo no contexto (evitar vazamento de ficha)
 - Confirmar se `InterpretadorIntencao` e `SimuladorPaciente` são chamadas separadas ou combinadas
 

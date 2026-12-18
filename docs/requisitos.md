@@ -80,7 +80,7 @@ Aplicação web educacional para treinamento individual de estações OSCE. Estu
 
 ### Procedência e versionamento
 
-> **Nota de numeração:** Os identificadores **RF-037 a RF-051** e **RNF-013 a RNF-015** não estão definidos na versão atual da especificação. O histórico do repositório não contém versões anteriores desses documentos (a documentação foi consolidada no commit `6247687`). Não é possível determinar se esses identificadores correspondiam a requisitos removidos, renumerados ou esquecidos. A numeração atual é mantida sem preenchimento das lacunas para preservar rastreabilidade. **Pendência:** confirmar origem das lacunas com a equipe responsável pela especificação anterior.
+> **Nota de numeração:** Os identificadores **RF-037 a RF-051** e **RNF-013 a RNF-015** não estão definidos na versão atual da especificação. O histórico do repositório não contém versões anteriores desses documentos (a documentação foi consolidada no commit `6247687`). Não é possível determinar se esses identificadores correspondiam a requisitos removidos, renumerados ou esquecidos. A numeração atual é mantida sem preenchimento das lacunas para preservar rastreabilidade.
 
 - **RF-052:** permitir definir origem do conteúdo (`tipo_origem`).
 - **RF-053:** registrar referência do material original (`referencia_origem`).
@@ -150,5 +150,3 @@ Aplicação web educacional para treinamento individual de estações OSCE. Estu
 ## 7. Rastreabilidade
 
 Os identificadores **RF-037 a RF-051** e **RNF-013 a RNF-015** não estão definidos na versão atual. O histórico do repositório não contém versões anteriores da documentação (consolidada no commit `6247687`). Não foi possível determinar se correspondem a requisitos removidos, renumerados ou esquecidos. As lacunas são mantidas documentadas sem preenchimento. A sequência RF-052 a RF-060 e RNF-016 a RNF-020 foi preservada conforme a proposta recebida.
-
-**Pendência:** confirmar origem das lacunas com a equipe responsável pela especificação anterior, se aplicável.

@@ -1,7 +1,7 @@
 # Documentação do OSCE Trainer
 
-**Versão documental:** 1.4  
-**Data:** 2026-11-15  
+**Versão documental:** 1.5
+**Data:** 2026-11-17
 **Status:** base documental consolidada; pendente validação clínica e decisões técnicas para início da implementação
 
 Esta documentação reúne visão do produto, requisitos, regras de negócio, arquitetura em camadas, decisões arquiteturais, referências de implementação e procedência dos materiais clínicos. A organização e as convenções familiares do projeto SomDiabetes são usadas como referência de código, sem substituir a arquitetura em camadas definida para este produto.
@@ -12,7 +12,7 @@ Esta documentação reúne visão do produto, requisitos, regras de negócio, ar
 |---|---|---|
 | [Requisitos](requisitos.md) | 1.2 | Visão, escopo, atores, requisitos funcionais (RF-001 a RF-060) e não funcionais (RNF-001 a RNF-020) |
 | [Regras de negócio](regras-de-negocio.md) | 1.5 | Regras identificadas como `RB` (estados, contratos IA, políticas de falha, rastreabilidade) |
-| [Arquitetura](arquitetura.md) | 1.6 | Camadas, módulos, dependências, modelo conceitual + proposta física, IA, persistência |
+| [Arquitetura](arquitetura.md) | 1.7 | Camadas, módulos, dependências, modelo conceitual + proposta física, IA, persistência |
 | [Decisões arquiteturais](decisoes-arquiteturais.md) | 1.3 | Índice dos ADRs (ADR-001 a ADR-006) |
 | [Estações clínicas](estacoes/README.md) | — | Estado, procedência e estrutura dos casos-piloto |
 
